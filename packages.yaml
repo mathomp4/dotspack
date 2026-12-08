@@ -57,6 +57,7 @@ packages:
     require:
     - spec: +debug
       when: platform=darwin
+    variants: ~pnetcdf ~xerces
 
   flex:
     externals:
@@ -133,6 +134,9 @@ packages:
     - spec: groff@1.24.1
       prefix: /opt/homebrew
 
+  hdf5:
+    variants: +fortran +szip +hl +threadsafe +mpi
+
   libpressio:
     variants: +blosc +blosc2 +fpzip +hdf5 +mpi +netcdf +sz +sz3 +zfp
 
@@ -201,6 +205,12 @@ packages:
       prefix: /opt/homebrew
     - spec: perl@5.34.1~cpanm+opcode+open+shared+threads
       prefix: /usr
+
+  pflogger:
+    variants: +mpi
+
+  pfunit:
+    variants: +mpi +fhamcrest
 
   pkgconf:
     externals:
